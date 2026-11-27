@@ -1,93 +1,198 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!doctype html>
+<html lang="es">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Description" content="Portfolio profesional JAG: gestión de proyectos tecnológicos, OSS y telecomunicaciones, inteligencia artificial y análisis de datos.">
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2775.2">
-  <style type="text/css">
-    body {background-color: #f4f5f6}
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 18.6px '.SF NS'; color: #121a2c; -webkit-text-stroke: #121a2c}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.8px 'Helvetica Neue'; color: #535f73; -webkit-text-stroke: #535f73}
-    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 8.8px '.SF NS'; color: #264778; -webkit-text-stroke: #264778}
-    p.p5 {margin: 0.0px 0.0px 15.4px 0.0px; font: 15.4px 'Helvetica Neue'; color: #535f73; -webkit-text-stroke: #535f73}
-    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 9.4px 'Helvetica Neue'; color: #313f57; -webkit-text-stroke: #313f57; background-color: #ffffff; background-color: rgba(255, 255, 255, 0.55)}
-    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; font: 8.6px 'Helvetica Neue'; color: #535f73; -webkit-text-stroke: #535f73}
-    p.p9 {margin: 0.0px 0.0px 0.0px 0.0px; font: 16.0px 'Helvetica Neue'; color: #535f73; -webkit-text-stroke: #535f73}
-    p.p10 {margin: 0.0px 0.0px 0.0px 0.0px; font: 9.0px 'Helvetica Neue'; color: #778395; -webkit-text-stroke: #778395}
-    p.p12 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.3px 'Helvetica Neue'; color: #535f73; -webkit-text-stroke: #535f73}
-    p.p13 {margin: 0.0px 0.0px 0.0px 0.0px; font: 8.4px 'Helvetica Neue'; color: #324868; -webkit-text-stroke: #324868}
-    p.p14 {margin: 0.0px 0.0px 16.0px 0.0px; font: 16.0px 'Helvetica Neue'; color: #535f73; -webkit-text-stroke: #535f73}
-    p.p15 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.5px 'Helvetica Neue'; color: #121a2c; -webkit-text-stroke: #121a2c}
-    p.p16 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.3px 'Helvetica Neue'; color: #535f73; -webkit-text-stroke: #535f73}
-    p.p17 {margin: 0.0px 0.0px 0.0px 0.0px; font: 8.8px '.SF NS'; color: #99b6dd; -webkit-text-stroke: #99b6dd}
-    p.p19 {margin: 0.0px 0.0px 0.0px 0.0px; font: 16.0px 'Helvetica Neue'; color: #b9c4d2; -webkit-text-stroke: #b9c4d2}
-    p.p20 {margin: 0.0px 0.0px 0.0px 0.0px; font: 9.6px 'Helvetica Neue'; color: #535f73; -webkit-text-stroke: #535f73}
-    span.s1 {font-kerning: none; background-color: rgba(244, 245, 246, 0.92)}
-    span.s2 {font-kerning: none}
-    span.s3 {font-kerning: none; background-color: #ffffff}
-    span.s4 {font-kerning: none; background-color: #e9eff5}
-    span.s5 {font-kerning: none; background-color: #121a2c}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio profesional JAG: gestión de proyectos tecnológicos, OSS y telecomunicaciones, inteligencia artificial y análisis de datos.">
+  <meta name="theme-color" content="#f6f7f8">
+  <title>JAG. | Portfolio profesional</title>
+  <style>
+    :root {
+      --ink: #17243a; --muted: #667386; --line: #e2e6eb;
+      --paper: #f6f7f8; --white: #fff; --accent: #315b8b;
+      --soft: #edf2f7; --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink);
+      font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
+    header { position: sticky; top: 0; z-index: 5; background: rgba(246,247,248,.92);
+      backdrop-filter: blur(14px); border-bottom: 1px solid rgba(226,230,235,.8); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font-size: 1.55rem; font-weight: 800; letter-spacing: -.08em; }
+    nav { display: flex; flex-wrap: wrap; gap: 26px; color: var(--muted); font-size: .9rem; }
+    nav a:hover, .text-link:hover { color: var(--accent); }
+    .hero { padding: 112px 0 96px; border-bottom: 1px solid var(--line); }
+    .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .15em; font-size: .73rem; font-weight: 750; }
+    h1 { max-width: 850px; margin: 22px 0; font-size: clamp(2.8rem, 7vw, 5.8rem); line-height: 1.02; letter-spacing: -.065em; font-weight: 700; }
+    .lead { max-width: 690px; color: var(--muted); font-size: clamp(1.08rem, 2vw, 1.28rem); }
+    .tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 30px; }
+    .tag { border: 1px solid #d7dee7; border-radius: 99px; padding: 7px 13px; font-size: .78rem; color: #40516a; background: rgba(255,255,255,.55); }
+    section { padding: 82px 0; border-bottom: 1px solid var(--line); }
+    .section-head { display: grid; grid-template-columns: 220px 1fr; gap: 32px; margin-bottom: 34px; }
+    .section-kicker { color: var(--muted); text-transform: uppercase; letter-spacing: .13em; font-size: .72rem; font-weight: 700; padding-top: 10px; }
+    h2 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.7rem); letter-spacing: -.045em; line-height: 1.12; }
+    .section-intro { color: var(--muted); max-width: 720px; margin: 13px 0 0; }
+    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+    .project { min-height: 245px; display: flex; flex-direction: column; justify-content: space-between; background: var(--white);
+      border: 1px solid var(--line); border-radius: 16px; padding: 26px; transition: transform .2s ease, box-shadow .2s ease; }
+    .project:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(23,36,58,.07); }
+    .project .num { color: #8a96a6; font-size: .75rem; letter-spacing: .1em; }
+    .project h3 { margin: 24px 0 8px; font-size: 1.35rem; letter-spacing: -.025em; }
+    .project p { margin: 0; color: var(--muted); font-size: .94rem; }
+    .status { display: inline-flex; align-self: flex-start; margin-top: 22px; border-radius: 99px; padding: 5px 10px;
+      background: var(--soft); color: #405b7b; font-size: .7rem; font-weight: 700; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+    .two-col p { color: var(--muted); margin-top: 0; }
+    .capabilities { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
+    .cap { padding: 17px 0; border-bottom: 1px solid var(--line); }
+    .cap strong { display: block; font-size: .96rem; }
+    .cap span { color: var(--muted); font-size: .86rem; }
+    .callout { background: #17243a; color: #fff; border-radius: 18px; padding: 38px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .callout h2 { max-width: 620px; }
+    .callout p { color: #c5cfdb; max-width: 620px; margin-bottom: 0; }
+    .foot { padding: 28px 0 42px; display: flex; justify-content: space-between; gap: 18px; color: var(--muted); font-size: .8rem; }
+    @media (max-width: 720px) {
+      .wrap { width: min(100% - 32px, var(--max)); }
+      .nav { min-height: 66px; align-items: flex-start; padding: 17px 0; flex-direction: column; gap: 10px; }
+      nav { gap: 16px; font-size: .82rem; }
+      .hero { padding: 76px 0 66px; }
+      section { padding: 62px 0; }
+      .section-head, .two-col { grid-template-columns: 1fr; gap: 16px; }
+      .project-grid, .capabilities { grid-template-columns: 1fr; }
+      .callout { padding: 27px; }
+      .foot { flex-direction: column; }
+    }
   </style>
 </head>
 <body>
-<p class="p1"><span class="s1">JAGutierrez.</span></p>
-<p class="p2"><span class="s1">Proyectos</span></p>
-<p class="p2"><span class="s1">Perfil</span></p>
-<p class="p2"><span class="s1">Enfoque</span></p>
-<p class="p2"><span class="s1">Contacto</span></p>
-<p class="p3"><span class="s2">PORTFOLIO PROFESIONAL · TECNOLOGÍA · GESTIÓN</span></p>
-<h1 style="margin: 0.0px 0.0px 22.0px 0.0px; font: 56.0px 'Helvetica Neue'; color: #121a2c; -webkit-text-stroke: #121a2c"><span class="s2"><b>Conectando tecnología, personas y proyectos.</b></span></h1>
-<p class="p5"><span class="s2">Experiencia en gestión de proyectos tecnológicos, telecomunicaciones y coordinación de equipos. Explorando nuevas formas de trabajar mediante inteligencia artificial y análisis de datos.</span></p>
-<p class="p6"><span class="s2">IT Project Management</span></p>
-<p class="p6"><span class="s2">OSS / Telecom</span></p>
-<p class="p6"><span class="s2">ITSM &amp; Service Delivery</span></p>
-<p class="p6"><span class="s2">AI &amp; Data Analytics</span></p>
-<p class="p7"><span class="s2"><b>01 / PROYECTOS</b></span></p>
-<h2 style="margin: 0.0px 0.0px 0.0px 0.0px; font: 32.0px 'Helvetica Neue'; color: #121a2c; -webkit-text-stroke: #121a2c"><span class="s2"><b>Trabajo práctico. Aprendizaje aplicado.</b></span></h2>
-<p class="p9"><span class="s2">Una selección de iniciativas y casos prácticos para explorar cómo la tecnología, los datos y la inteligencia artificial pueden aportar valor a la gestión de proyectos.</span></p>
-<p class="p10"><span class="s3">PROJECT 01</span></p>
-<h3 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 16.2px 'Helvetica Neue'; color: #121a2c; -webkit-text-stroke: #121a2c"><span class="s3"><b>AI-Assisted Project Management</b><b></b></span></h3>
-<p class="p12"><span class="s3">Aplicación práctica de IA a la planificación, seguimiento, gestión de riesgos y reporting de un proyecto tecnológico simulado.</span></p>
-<p class="p13"><span class="s4"><b>En desarrollo</b><b></b></span></p>
-<p class="p10"><span class="s3">PROJECT 02</span></p>
-<h3 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 16.2px 'Helvetica Neue'; color: #121a2c; -webkit-text-stroke: #121a2c"><span class="s3"><b>Data Analytics &amp; Power BI</b><b></b></span></h3>
-<p class="p12"><span class="s3">Exploración de datos, preparación de información e indicadores para facilitar el seguimiento y la toma de decisiones.</span></p>
-<p class="p13"><span class="s4"><b>En preparación</b><b></b></span></p>
-<p class="p10"><span class="s3">PROJECT 03</span></p>
-<h3 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 16.2px 'Helvetica Neue'; color: #121a2c; -webkit-text-stroke: #121a2c"><span class="s3"><b>Technology &amp; OSS</b><b></b></span></h3>
-<p class="p12"><span class="s3">Conocimiento de entornos OSS, monitorización de redes y coordinación de servicios y equipos tecnológicos.</span></p>
-<p class="p13"><span class="s4"><b>Experiencia profesional</b><b></b></span></p>
-<p class="p10"><span class="s3">PROJECT 04</span></p>
-<h3 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 16.2px 'Helvetica Neue'; color: #121a2c; -webkit-text-stroke: #121a2c"><span class="s3"><b>Continuous Improvement</b><b></b></span></h3>
-<p class="p12"><span class="s3">Metodologías, herramientas y aprendizajes para mejorar la organización, la colaboración y la entrega de proyectos.</span></p>
-<p class="p13"><span class="s4"><b>Próximamente</b><b></b></span></p>
-<p class="p7"><span class="s2"><b>02 / PERFIL</b></span></p>
-<h2 style="margin: 0.0px 0.0px 0.0px 0.0px; font: 32.0px 'Helvetica Neue'; color: #121a2c; -webkit-text-stroke: #121a2c"><span class="s2"><b>Gestión con perspectiva tecnológica.</b></span></h2>
-<p class="p9"><span class="s2">Un perfil construido alrededor de la coordinación, la planificación y la entrega de proyectos en entornos tecnológicos complejos.</span></p>
-<p class="p14"><span class="s2">Mi trayectoria profesional se ha desarrollado principalmente en proyectos de telecomunicaciones y operaciones tecnológicas, trabajando con equipos multidisciplinares, proveedores y diferentes interlocutores.</span></p>
-<p class="p14"><span class="s2">Me interesa combinar esa experiencia con herramientas de análisis de datos, inteligencia artificial y automatización para mejorar la visibilidad, la eficiencia y la toma de decisiones.</span></p>
-<p class="p15"><span class="s2"><b>Project Management</b></span></p>
-<p class="p16"><span class="s2">Planificación, coordinación, hitos y entregables</span></p>
-<p class="p15"><span class="s2"><b>OSS / Telecom</b></span></p>
-<p class="p16"><span class="s2">Monitorización y evolución de servicios de red</span></p>
-<p class="p15"><span class="s2"><b>ITSM</b></span></p>
-<p class="p16"><span class="s2">Gestión de cambios, incidencias y servicios</span></p>
-<p class="p15"><span class="s2"><b>Data &amp; Reporting</b></span></p>
-<p class="p16"><span class="s2">Excel, Power BI, Power Query y DAX</span></p>
-<p class="p15"><span class="s2"><b>AI-assisted workflows</b></span></p>
-<p class="p16"><span class="s2">Análisis, documentación y soporte al PM</span></p>
-<p class="p15"><span class="s2"><b>Stakeholder coordination</b></span></p>
-<p class="p16"><span class="s2">Equipos, proveedores y comunicación</span></p>
-<p class="p7"><span class="s2"><b>03 / ENFOQUE</b></span></p>
-<h2 style="margin: 0.0px 0.0px 0.0px 0.0px; font: 32.0px 'Helvetica Neue'; color: #121a2c; -webkit-text-stroke: #121a2c"><span class="s2"><b>La tecnología es una herramienta. El criterio sigue siendo humano.</b></span></h2>
-<p class="p9"><span class="s2">Este portfolio documenta proyectos, pruebas y aprendizajes. Distingue la experiencia profesional de los casos prácticos personales y explica cómo se han obtenido y validado los resultados.</span></p>
-<p class="p17"><span class="s5">04 / CONTACTO</span></p>
-<h2 style="margin: 0.0px 0.0px 0.0px 0.0px; font: 32.0px 'Helvetica Neue'; color: #ffffff; -webkit-text-stroke: #ffffff"><span class="s5"><b>¿Hablamos de tecnología y proyectos?</b><b></b></span></h2>
-<p class="p19"><span class="s5">Este espacio está en construcción. Próximamente incluirá los canales de contacto y enlaces profesionales.</span></p>
-<p class="p20"><span class="s2">© 2026 JAGutierrez · Portfolio profesional</span></p>
-<p class="p20"><span class="s2">Gestión de proyectos · Tecnología · Innovación</span></p>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="JAG, inicio">JAG.</a>
+      <nav aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#perfil">Perfil</a>
+        <a href="#enfoque">Enfoque</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero" id="inicio">
+      <div class="eyebrow">Portfolio profesional · Tecnología · Gestión</div>
+      <h1>Conectando tecnología, personas y proyectos.</h1>
+      <p class="lead">Experiencia en gestión de proyectos tecnológicos, telecomunicaciones y coordinación de equipos. Explorando nuevas formas de trabajar mediante inteligencia artificial y análisis de datos.</p>
+      <div class="tags">
+        <span class="tag">IT Project Management</span>
+        <span class="tag">OSS / Telecom</span>
+        <span class="tag">ITSM & Service Delivery</span>
+        <span class="tag">AI & Data Analytics</span>
+      </div>
+    </div>
+
+    <section id="proyectos">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">01 / Proyectos</div>
+          <div>
+            <h2>Trabajo práctico. Aprendizaje aplicado.</h2>
+            <p class="section-intro">Una selección de iniciativas y casos prácticos para explorar cómo la tecnología, los datos y la inteligencia artificial pueden aportar valor a la gestión de proyectos.</p>
+          </div>
+        </div>
+        <div class="project-grid">
+          <article class="project">
+            <div>
+              <div class="num">PROJECT 01</div>
+              <h3>AI-Assisted Project Management</h3>
+              <p>Aplicación práctica de IA a la planificación, seguimiento, gestión de riesgos y reporting de un proyecto tecnológico simulado.</p>
+            </div>
+            <span class="status">En desarrollo</span>
+          </article>
+          <article class="project">
+            <div>
+              <div class="num">PROJECT 02</div>
+              <h3>Data Analytics & Power BI</h3>
+              <p>Exploración de datos, preparación de información e indicadores para facilitar el seguimiento y la toma de decisiones.</p>
+            </div>
+            <span class="status">En preparación</span>
+          </article>
+          <article class="project">
+            <div>
+              <div class="num">PROJECT 03</div>
+              <h3>Technology & OSS</h3>
+              <p>Conocimiento de entornos OSS, monitorización de redes y coordinación de servicios y equipos tecnológicos.</p>
+            </div>
+            <span class="status">Experiencia profesional</span>
+          </article>
+          <article class="project">
+            <div>
+              <div class="num">PROJECT 04</div>
+              <h3>Continuous Improvement</h3>
+              <p>Metodologías, herramientas y aprendizajes para mejorar la organización, la colaboración y la entrega de proyectos.</p>
+            </div>
+            <span class="status">Próximamente</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="perfil">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">02 / Perfil</div>
+          <div>
+            <h2>Gestión con perspectiva tecnológica.</h2>
+            <p class="section-intro">Un perfil construido alrededor de la coordinación, la planificación y la entrega de proyectos en entornos tecnológicos complejos.</p>
+          </div>
+        </div>
+        <div class="two-col">
+          <div>
+            <p>Mi trayectoria profesional se ha desarrollado principalmente en proyectos de telecomunicaciones y operaciones tecnológicas, trabajando con equipos multidisciplinares, proveedores y diferentes interlocutores.</p>
+            <p>Me interesa combinar esa experiencia con herramientas de análisis de datos, inteligencia artificial y automatización para mejorar la visibilidad, la eficiencia y la toma de decisiones.</p>
+          </div>
+          <div class="capabilities">
+            <div class="cap"><strong>Project Management</strong><span>Planificación, coordinación, hitos y entregables</span></div>
+            <div class="cap"><strong>OSS / Telecom</strong><span>Monitorización y evolución de servicios de red</span></div>
+            <div class="cap"><strong>ITSM</strong><span>Gestión de cambios, incidencias y servicios</span></div>
+            <div class="cap"><strong>Data & Reporting</strong><span>Excel, Power BI, Power Query y DAX</span></div>
+            <div class="cap"><strong>AI-assisted workflows</strong><span>Análisis, documentación y soporte al PM</span></div>
+            <div class="cap"><strong>Stakeholder coordination</strong><span>Equipos, proveedores y comunicación</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="enfoque">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">03 / Enfoque</div>
+          <div>
+            <h2>La tecnología es una herramienta. El criterio sigue siendo humano.</h2>
+            <p class="section-intro">Este portfolio documenta proyectos, pruebas y aprendizajes. Distingue la experiencia profesional de los casos prácticos personales y explica cómo se han obtenido y validado los resultados.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="wrap">
+        <div class="callout">
+          <div>
+            <div class="eyebrow" style="color:#a9c4e4">04 / Contacto</div>
+            <h2>¿Hablamos de tecnología y proyectos?</h2>
+            <p>Este espacio está en construcción. Próximamente incluirá los canales de contacto y enlaces profesionales.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>© 2026 JAG · Portfolio profesional</span>
+    <span>Gestión de proyectos · Tecnología · Innovación</span>
+  </footer>
 </body>
 </html>
