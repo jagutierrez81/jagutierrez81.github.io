@@ -13,7 +13,7 @@
       backdrop-filter: blur(14px); border-bottom: 1px solid rgba(226,230,235,.8); }
     .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .brand { display: inline-flex; align-items: center; flex: 0 0 auto; }
-.brand-logo { display: block; width: auto; height: 25px; }
+.brand-logo { display: block; width: 50px; height: auto; }
     nav { display: flex; flex-wrap: wrap; gap: 26px; color: var(--muted); font-size: .9rem; }
     nav a:hover, .text-link:hover { color: var(--accent); }
     .hero { padding: 112px 0 96px; border-bottom: 1px solid var(--line); }
