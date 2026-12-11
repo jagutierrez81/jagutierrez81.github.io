@@ -1,4 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1179" height="530" viewBox="0 40 1179 530" role="img" aria-labelledby="logo-title">
-  <title id="logo-title">JAG en azul marino con punto azul</title>
-  <image href="jag-wordmark.png" x="0" y="0" width="1179" height="644" preserveAspectRatio="none" />
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="280" viewBox="0 0 50 28" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">JAG con punto azul</title>
+  <g transform="translate(0 21.7) scale(1 1.15) translate(0 -21.7)">
+    <text x="0" y="21.7" fill="#17243a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24.8" font-weight="800" letter-spacing="-1.984">JAG</text>
+  </g>
+  <circle cx="46.3" cy="20.2" r="2.4" fill="#1684df" />
 </svg>
