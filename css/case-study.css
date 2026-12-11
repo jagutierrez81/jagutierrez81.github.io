@@ -34,3 +34,41 @@
 .case-end-links { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 30px 0 70px; }
 .case-end-links a { color: var(--accent); font-weight: 700; }
 
+
+@media (max-width: 720px) {
+  .breadcrumbs { padding-top: 22px; }
+  .case-hero { padding: 54px 0 42px; }
+  .case-section { padding: 54px 0; }
+  .case-section--tint { padding: 24px 18px; }
+  .case-section-head { grid-template-columns: 1fr; gap: 12px; }
+  .case-facts, .limits-grid { grid-template-columns: 1fr; }
+  .evidence-grid { grid-template-columns: 1fr; }
+  .evidence--wide { grid-column: auto; }
+  .evidence--mobile img { max-height: 560px; }
+  .case-end-links { flex-direction: column; padding-bottom: 54px; }
+}
+
+
+/* Project 03 */
+.oss-evidence-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.oss-evidence-card { display: flex; flex-direction: column; align-items: flex-start; min-height: 210px; padding: 24px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.oss-evidence-card > strong { margin-top: 20px; color: var(--accent); font-size: clamp(2.3rem, 5vw, 3.5rem); letter-spacing: -.06em; line-height: 1; }
+.oss-evidence-card h3 { margin: 10px 0 7px; font-size: 1.1rem; }
+.oss-evidence-card p { margin: 0; color: var(--muted); font-size: .9rem; }
+.oss-evidence-card--note { background: #edf2f7; }
+.oss-evidence-card--note h3 { margin-top: 20px; }
+.oss-evidence-label { display: block; color: var(--muted); font-size: .7rem; font-weight: 750; letter-spacing: .11em; }
+.oss-role-boundary { margin-top: 28px; padding: 20px 24px; border-left: 3px solid var(--accent); border-radius: 10px; background: #fff; }
+.oss-role-boundary strong { display: block; margin-bottom: 5px; font-size: .93rem; }
+.oss-role-boundary p { margin: 0; color: var(--muted); font-size: .9rem; }
+.oss-secondary { max-width: 940px; padding: 22px 24px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.oss-secondary-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 28px; margin: 0; padding: 0; list-style: none; }
+.oss-secondary-list li { color: var(--muted); font-size: .9rem; }
+.oss-secondary-list strong { color: var(--ink); }
+.oss-secondary > p { margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: .86rem; }
+@media (max-width: 720px) {
+  .oss-evidence-grid { grid-template-columns: 1fr; }
+  .oss-evidence-card { padding: 20px; }
+  .oss-secondary-list { grid-template-columns: 1fr; }
+  .oss-secondary { padding: 18px; }
+}
